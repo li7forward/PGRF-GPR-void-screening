@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Local data and generated artifacts
+datasets/
+manifests/
+runs/
+outputs/
+figures/
+paper_package*/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.out
+
+# Local config
+configs/local_paths.yaml
+
+# System files
+.DS_Store
+Thumbs.db

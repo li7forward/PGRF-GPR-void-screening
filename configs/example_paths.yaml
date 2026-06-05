@@ -1,0 +1,22 @@
+# Copy this file to configs/local_paths.yaml and edit the values for your machine.
+
+project_root: .
+
+simulation:
+  gprmax_device_aligned_root: /path/to/GPR_sim_device_aligned
+  manifest: manifests/gprmax_device_aligned_manifest.csv
+  imagefolder_view: datasets/GPR_sim_device_aligned_scenario_view
+  gpr3_view: datasets/GPR_sim_device_aligned_scenario_view_gpr3
+
+real_data:
+  five_fold_root: datasets/GPR_void_like_binary_views_kfold_buffered
+  urdd_target_prefix: datasets/GPR_void_like_binary_views/urdd_target_adapted_5fold_seed2037
+  specimen_root: datasets/specimen_test_20260603
+
+runs:
+  sim_pretrain: runs/sim_gpr3_effb0_pretrain
+  dual_physics: runs/dual_physics_fusion_20260531
+  pgrf_target_cv: runs/urdd_target_adapted_5fold_pgrf_20260601
+
+results:
+  metrics: results/metrics

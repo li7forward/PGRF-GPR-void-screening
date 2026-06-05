@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Simulation-assisted PGRF for GPR void-like defect screening"
+authors:
+  - family-names: "Zhou"
+    given-names: ""
+year: 2026
+version: "0.1.0"
+repository-code: "https://github.com/li7forward/PGRF-GPR-void-screening"
+license: "MIT"

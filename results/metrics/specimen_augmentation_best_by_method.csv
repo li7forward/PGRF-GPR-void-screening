@@ -1,0 +1,5 @@
+variant,method,accuracy,sensitivity,specificity,plain_fpr,tp,tn,fp,fn
+timecrop15,PGRF_convex_logit,0.75,0.6666666666666666,1.0,0.0,4,2,0,2
+contrast_norm,PGRF_global_val_selected,0.875,0.8333333333333334,1.0,0.0,5,2,0,1
+contrast_norm_timecrop15,SimInit_GPR3_PhysAug,0.75,0.6666666666666666,1.0,0.0,4,2,0,2
+horizontal_reverse,Strong_RGB_CostCE,0.75,1.0,0.0,1.0,6,0,2,0
