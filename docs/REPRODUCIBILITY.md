@@ -24,7 +24,7 @@ python scripts/train_torchvision_cls.py --data datasets/GPR_void_like_binary_vie
 For the five-fold simulation pre-training ablation used in the paper, run:
 
 ```bash
-bash scripts/run_simpretrain_gpr3_posaug4_fixed_20260524.sh
+bash scripts/run_simpretrain_gpr3_posaug4_fixed.sh
 ```
 
 ## 3. Dual Physics Fusion
@@ -32,7 +32,7 @@ bash scripts/run_simpretrain_gpr3_posaug4_fixed_20260524.sh
 The dual model compares a no-augmentation baseline, a physics-augmentation-only baseline, and the simulation-pretrained physics branch:
 
 ```bash
-python scripts/run_dual_physics_fusion_experiments_20260531.py
+python scripts/run_dual_physics_fusion_experiments.py
 ```
 
 ## 4. Target-adapted PGRF Evaluation
@@ -40,8 +40,8 @@ python scripts/run_dual_physics_fusion_experiments_20260531.py
 After the RGB and GPR3 target folds are trained:
 
 ```bash
-python scripts/run_urdd_target_cv_pgrf_20260601.py
-python scripts/eval_urdd_target_cv_pgrf_20260601.py
+python scripts/run_urdd_target_cv_pgrf.py
+python scripts/eval_urdd_target_cv_pgrf.py
 ```
 
 The pooled metrics are written to `results/metrics/` by default.
@@ -51,7 +51,7 @@ The pooled metrics are written to `results/metrics/` by default.
 Run the fixed PGRF policy on specimen scans:
 
 ```bash
-python scripts/eval_specimen_pgrf_20260603.py --root . --data datasets/specimen_test_20260603 --out results/specimen_real_20260603
+python scripts/eval_specimen_pgrf.py --root . --data datasets/specimen_test --out results/specimen_real
 ```
 
 The manuscript uses this stage as the final physical specimen verification rather than as an exploratory analysis.

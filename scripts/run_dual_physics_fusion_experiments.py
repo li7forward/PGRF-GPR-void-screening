@@ -4,12 +4,12 @@ from pathlib import Path
 
 py = os.environ.get('PYTHON', sys.executable)
 data_root = Path(os.environ.get('PGRF_DATA_ROOT', 'datasets/GPR_void_like_binary_views_kfold_buffered'))
-out_root = Path(os.environ.get('PGRF_OUT_ROOT', 'runs/dual_physics_fusion_20260531'))
+out_root = Path(os.environ.get('PGRF_OUT_ROOT', 'runs/dual_physics_fusion'))
 out_root.joinpath('logs').mkdir(parents=True, exist_ok=True)
 env=os.environ.copy(); env['PYTHONPATH']=env.get('PYTHONPATH', '.:scripts')
 sim_phys = os.environ.get(
     'PGRF_SIM_BACKBONE',
-    'runs/buffered_simpretrain_gpr3_posaug4_20260524/sim_gpr3_effb0_pretrain/sim_pretrained_backbone.pth'
+    'runs/buffered_simpretrain_gpr3_posaug4/sim_gpr3_effb0_pretrain/sim_pretrained_backbone.pth'
 )
 variants=[
   ('dual_costce_noaug', []),

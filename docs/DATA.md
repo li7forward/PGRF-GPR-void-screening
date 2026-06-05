@@ -67,13 +67,13 @@ The positive class used in the manuscript is `void_like`. False negatives are we
 Real specimen scans are expected to use a manifest-driven folder:
 
 ```text
-datasets/specimen_test_YYYYMMDD/
+datasets/specimen_test/
   manifest.csv
   scan_001.png
   scan_002.png
 ```
 
-The manifest must include `image_path` and the binary target label used by `scripts/eval_specimen_pgrf_20260603.py`.
+The manifest must include `image_path` and the binary target label used by `scripts/eval_specimen_pgrf.py`.
 
 ## External Assets
 

@@ -12,8 +12,8 @@ The repository is organized as a paper-code release: scripts are kept runnable, 
 - `scripts/train_sim_pretrain.py`: trains the simulation pre-training backbone.
 - `scripts/train_torchvision_cls.py`: trains real-data classifiers with RGB or GPR3 inputs.
 - `scripts/train_dual_gpr_physics_fusion_cls.py`: trains the dual RGB/GPR-physics fusion model.
-- `scripts/eval_urdd_target_cv_pgrf_20260601.py`: evaluates the PGRF policy on target-adapted five-fold validation.
-- `scripts/eval_specimen_pgrf_20260603.py`: evaluates the fixed PGRF policy on real specimen scans.
+- `scripts/eval_urdd_target_cv_pgrf.py`: evaluates the PGRF policy on target-adapted five-fold validation.
+- `scripts/eval_specimen_pgrf.py`: evaluates the fixed PGRF policy on real specimen scans.
 - `results/metrics/`: manuscript-level CSV summaries for simulation pre-training, PGRF, and real specimen validation.
 
 Large radargrams, third-party datasets, trained checkpoints, and raw FDTD outputs are not committed. See `docs/DATA.md` for the expected layout.
@@ -101,8 +101,8 @@ Run the target-adapted PGRF evaluation after the RGB and GPR3 folds are trained:
 
 ```bash
 PGRF_PROJECT_ROOT=$(pwd) \
-PGRF_RUN_ROOT=runs/urdd_target_adapted_5fold_pgrf_20260601 \
-python scripts/eval_urdd_target_cv_pgrf_20260601.py
+PGRF_RUN_ROOT=runs/urdd_target_adapted_5fold_pgrf \
+python scripts/eval_urdd_target_cv_pgrf.py
 ```
 
 ## Reported Results

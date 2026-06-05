@@ -7,13 +7,13 @@ import json
 
 PYTHON = os.environ.get('PYTHON', sys.executable)
 DATA_PREFIX = Path(os.environ.get('PGRF_DATA_PREFIX', 'datasets/GPR_void_like_binary_views/urdd_target_adapted_5fold_seed2037'))
-OUT = Path(os.environ.get('PGRF_OUT_ROOT', 'runs/urdd_target_adapted_5fold_pgrf_20260601'))
+OUT = Path(os.environ.get('PGRF_OUT_ROOT', 'runs/urdd_target_adapted_5fold_pgrf'))
 LOG = OUT / 'logs'
 LOG.mkdir(parents=True, exist_ok=True)
 DEVICE = os.environ.get('PGRF_DEVICE', 'cuda:0')
 INIT = os.environ.get(
     'PGRF_SIM_BACKBONE',
-    'runs/buffered_simpretrain_gpr3_posaug4_20260524/sim_gpr3_effb0_pretrain/sim_pretrained_backbone.pth'
+    'runs/buffered_simpretrain_gpr3_posaug4/sim_gpr3_effb0_pretrain/sim_pretrained_backbone.pth'
 )
 
 

@@ -130,12 +130,12 @@ def main():
         normalize01,
     )
 
-    data_dir = args.data or (root / "datasets/specimen_test_20260603")
-    out_dir = args.out or (root / "paper_package_q2_optimization_20260531/specimen_real_20260603")
-    run_root = root / "runs/urdd_target_adapted_5fold_pgrf_20260601"
+    data_dir = args.data or (root / "datasets/specimen_test")
+    out_dir = args.out or (root / "results/specimen_real")
+    run_root = root / "runs/urdd_target_adapted_5fold_pgrf"
     selection_path = (
         root
-        / "paper_package_q2_optimization_20260531/tables/urdd_5fold_target_adapted_pgrf_val_selections_20260601.csv"
+        / "results/metrics/urdd_5fold_target_adapted_pgrf_val_selections.csv"
     )
     out_dir.mkdir(parents=True, exist_ok=True)
 

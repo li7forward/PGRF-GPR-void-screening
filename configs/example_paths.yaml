@@ -11,12 +11,12 @@ simulation:
 real_data:
   five_fold_root: datasets/GPR_void_like_binary_views_kfold_buffered
   urdd_target_prefix: datasets/GPR_void_like_binary_views/urdd_target_adapted_5fold_seed2037
-  specimen_root: datasets/specimen_test_20260603
+  specimen_root: datasets/specimen_test
 
 runs:
   sim_pretrain: runs/sim_gpr3_effb0_pretrain
-  dual_physics: runs/dual_physics_fusion_20260531
-  pgrf_target_cv: runs/urdd_target_adapted_5fold_pgrf_20260601
+  dual_physics: runs/dual_physics_fusion
+  pgrf_target_cv: runs/urdd_target_adapted_5fold_pgrf
 
 results:
   metrics: results/metrics
